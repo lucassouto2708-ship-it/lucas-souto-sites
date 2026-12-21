@@ -1,0 +1,29 @@
+# Lucas Souto Sites
+
+> Estúdio individual de web design e desenvolvimento, do Lucas Souto, que cria sites sob medida (institucionais e landing pages), rápidos, responsivos e otimizados para o Google e para buscas por IA. Atendimento online para empresas e profissionais de todo o Brasil.
+
+## Serviços
+- Site institucional sob medida: design exclusivo, sem template genérico, com foco em transmitir confiança e gerar contatos.
+- Landing page: página única focada em conversão, que leva o visitante ao WhatsApp.
+- SEO e otimização para buscas e IA: estrutura técnica, dados estruturados e velocidade para aparecer no Google e em assistentes de IA.
+
+## Trabalhos recentes
+- Lagoa Odontologia (clínica odontológica): https://lagoaodontologia.vercel.app/
+- Elora Clinic (clínica de estética): https://eloraclinic.vercel.app/
+- WP Contabilidade (escritório de contabilidade): https://wpcontabilidade.vercel.app/
+
+## Como funciona
+1. Conversa: entendo o negócio, o público e o que o site precisa entregar.
+2. Design: visual exclusivo, alinhado à identidade da marca.
+3. Desenvolvimento: site rápido, responsivo e otimizado para o Google.
+4. No ar: publicação, ajustes finais e suporte.
+
+## Contato
+- Site: https://lucas-souto-sites.vercel.app/
+- WhatsApp: +55 33 99961-1482 (https://wa.me/5533999611482)
+
+## Perguntas frequentes
+- Atende outras cidades e estados? Sim, todo o processo é online, para todo o Brasil.
+- O site aparece no Google? Os sites são construídos com estrutura de SEO, dados estruturados e carregamento rápido.
+- Funciona no celular? Sim, todo site é responsivo.
+- Como começar? Chamar no WhatsApp contando sobre o negócio.
