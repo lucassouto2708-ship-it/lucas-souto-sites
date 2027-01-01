@@ -1,16 +1,20 @@
 # Lucas Souto Sites
 
-> Estúdio individual de web design e desenvolvimento, do Lucas Souto, que cria sites sob medida (institucionais e landing pages), rápidos, responsivos e otimizados para o Google e para buscas por IA. Atendimento online para empresas e profissionais de todo o Brasil.
+> Estúdio individual de web design e desenvolvimento, do Lucas Souto, que cria sites profissionais sob medida e com preço acessível (institucionais e landing pages), rápidos, responsivos e otimizados para o Google e para buscas por IA. Atendimento online para empresas e profissionais de todo o Brasil.
 
 ## Serviços
 - Site institucional sob medida: design exclusivo, sem template genérico, com foco em transmitir confiança e gerar contatos.
-- Landing page: página única focada em conversão, que leva o visitante ao WhatsApp.
+- Landing page: página única focada em conversão, que leva o visitante ao WhatsApp. Pronta em até 7 dias após o recebimento de textos e fotos.
 - SEO e otimização para buscas e IA: estrutura técnica, dados estruturados e velocidade para aparecer no Google e em assistentes de IA.
 
 ## Trabalhos recentes
 - Lagoa Odontologia (clínica odontológica): https://lagoaodontologia.vercel.app/
 - Elora Clinic (clínica de estética): https://eloraclinic.vercel.app/
 - WP Contabilidade (escritório de contabilidade): https://wpcontabilidade.vercel.app/
+
+## Guias
+- [Quanto custa um site profissional](https://lucas-souto-sites.vercel.app/quanto-custa-um-site): faixas de mercado, custos anuais e como comparar orçamentos.
+- [Como fazer um site barato](https://lucas-souto-sites.vercel.app/como-fazer-um-site-barato): comparação entre criador de sites, WordPress, IA e freelancer.
 
 ## Como funciona
 1. Conversa: entendo o negócio, o público e o que o site precisa entregar.
@@ -23,6 +27,8 @@
 - WhatsApp: +55 33 99961-1482 (https://wa.me/5533999611482)
 
 ## Perguntas frequentes
+- Quanto custa? Depende de páginas, conteúdo e funções. O preço é acessível para pequenos negócios, com orçamento fechado antes de começar.
+- Qual o prazo? Landing page em até 7 dias após o recebimento de textos e fotos.
 - Atende outras cidades e estados? Sim, todo o processo é online, para todo o Brasil.
 - O site aparece no Google? Os sites são construídos com estrutura de SEO, dados estruturados e carregamento rápido.
 - Funciona no celular? Sim, todo site é responsivo.
